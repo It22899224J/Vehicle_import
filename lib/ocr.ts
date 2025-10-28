@@ -1,5 +1,5 @@
 import { createWorker } from "tesseract.js";
-import { VehicleType } from "./calcAdvanced";
+import { VehicleType } from "./calc";
 
 export interface ParsedOCRData {
   model: string;
